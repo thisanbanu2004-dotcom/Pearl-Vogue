@@ -1,0 +1,51 @@
+name: pearl_vogue
+description: Pearl Vogue Fashion App with Firebase
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Firebase Core (required for all Firebase services)
+  firebase_core: ^4.9.0
+
+  # ── Firebase Authentication
+  firebase_auth: ^6.5.1
+
+  # ── Cloud Firestore (products, cart, orders, wishlist)
+  cloud_firestore: ^6.4.1
+
+  # ── Firebase Storage (product images, profile photos)
+  firebase_storage: ^13.4.1
+
+  # ── State Management
+  provider: ^6.1.1
+
+  # ── Image picker (profile photo upload)
+  image_picker: ^1.0.7
+
+  # ── Cached network images
+  cached_network_image: ^3.3.1
+
+  # ── Google Sign-In
+  google_sign_in: ^7.2.0
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # Add fonts or assets here if needed
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
